@@ -1,0 +1,8 @@
+{
+  "name": "AuraMind AI",
+  "description": "An all-in-one AI platform for professional CV building with digital signature integration, life coaching, and multi-modal problem solving across business, psychological, and technical domains.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
